@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ReMemory AI - Delete Your Account</title>
+    <style>
+        :root {
+            --bg: #F6F2EA;
+            --surface: #EFE8DA;
+            --border: #E2D9C7;
+            --accent: #C43D2B;
+            --accent-soft: #C0553C;
+            --text: #1C1B19;
+            --text-secondary: #4F4A44;
+            --text-muted: #857E74;
+            --safe: #3E4B6B;
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #141413;
+                --surface: #1F1E1C;
+                --border: #2E2C29;
+                --accent: #E8604F;
+                --accent-soft: #E8604F;
+                --text: #E8E4DC;
+                --text-secondary: #B8B2A8;
+                --text-muted: #7D776E;
+                --safe: #A9B6D8;
+            }
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background-color: var(--bg);
+            color: var(--text-secondary);
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Roboto, sans-serif;
+            font-size: 15px;
+            line-height: 1.8;
+            min-height: 100vh;
+        }
+        .container { max-width: 680px; margin: 0 auto; padding: 60px 24px 80px; }
+        .badge {
+            display: inline-block;
+            background: var(--accent);
+            color: #FFFFFF;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            padding: 5px 14px;
+            border-radius: 20px;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+        }
+        h1 { color: var(--text); font-size: 32px; font-weight: 800; letter-spacing: -0.5px; margin-bottom: 8px; }
+        .updated { color: var(--text-muted); font-size: 13px; margin-bottom: 48px; }
+        h2 {
+            color: var(--text);
+            font-size: 18px;
+            font-weight: 700;
+            margin-top: 40px;
+            margin-bottom: 12px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid var(--border);
+        }
+        p { margin-bottom: 16px; }
+        .highlight { color: var(--text); font-weight: 600; }
+        .card {
+            background-color: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 20px;
+            margin: 16px 0;
+        }
+        .card-title {
+            color: var(--safe);
+            font-size: 13px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 10px;
+        }
+        ul { list-style: none; padding: 0; }
+        ul li { position: relative; padding-left: 20px; margin-bottom: 8px; }
+        ul li::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 11px;
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background-color: var(--accent-soft);
+        }
+        a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+        a:hover { color: var(--text); }
+        a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+        .footer {
+            margin-top: 60px;
+            padding-top: 24px;
+            border-top: 1px solid var(--border);
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 13px;
+        }
+        .footer .logo { font-weight: 700; color: var(--text); font-size: 15px; margin-bottom: 4px; }
+        @media (max-width: 600px) {
+            .container { padding: 40px 18px 60px; }
+            h1 { font-size: 26px; }
+            h2 { font-size: 16px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <span class="badge">Account</span>
+        <h1><span lang="tr">Hesap silme</span><br>Account deletion</h1>
+        <p class="updated"><a href="#tr">Türkçe</a> &middot; <a href="#en">English</a></p>
+
+        <h2 id="tr" lang="tr">Hesabını sil</h2>
+        <div lang="tr">
+            <p>ReMemory'de hesap yalnızca Arkadaşlar için var ve Google ile bağlanınca açılır. Hesabını uygulamadan kendin silebilirsin; uygulama elinde değilse bize yazman yeterli.</p>
+            <div class="card">
+                <div class="card-title">Uygulamadan</div>
+                <ul>
+                    <li>ReMemory'yi aç, Arkadaşlar'a gir ve dişliye dokun.</li>
+                    <li><span class="highlight">Hesabımı sil</span>'i seç, açılan pencerede onayla.</li>
+                    <li>Profilin herkesten hemen kaybolur; geri kalanı genellikle birkaç dakikada silinir.</li>
+                </ul>
+            </div>
+            <div class="card">
+                <div class="card-title">Uygulama elinde değilse</div>
+                <ul>
+                    <li>Arkadaşlar'a bağlandığın Google adresinden <a href="mailto:gozummuratcan@gmail.com?subject=Delete%20my%20account">gozummuratcan@gmail.com</a> adresine yaz, konuya "Hesabımı sil" yaz.</li>
+                    <li>Hesabını en geç 30 gün içinde siler, bitince sana haber veririz.</li>
+                </ul>
+            </div>
+            <div class="card">
+                <div class="card-title">Silinenler</div>
+                <ul>
+                    <li>Giriş bilgin: Google hesabının adı, e-posta adresi ve resim adresi.</li>
+                    <li>Profilin, arkadaş kodun, profil fotoğrafın ve çalışma özetin.</li>
+                    <li>Arkadaş listen, isteklerin ve engellediğin kişiler.</li>
+                    <li>Gönderdiğin bütün mesajlar, fotoğraflar, ses kayıtları ve tepkiler. Gruplarından da çıkarsın.</li>
+                    <li>Düelloların, dürtmelerin ve telefonunun bildirim adresi.</li>
+                </ul>
+            </div>
+            <div class="card">
+                <div class="card-title">Kalanlar</div>
+                <ul>
+                    <li>Şikâyet edilen bir mesaj ve moderatörün onunla birlikte gördüğü önceki mesajlar, en çok 180 gün.</li>
+                    <li>Şikâyet edilen ya da otomatik denetimin durdurduğu bir fotoğraf, en çok 180 gün.</li>
+                    <li>Moderatörlerin verdiği kararların kaydı, adın olmadan.</li>
+                    <li>Teknik kayıtlar (IP adresi, cihaz türü) 30 gün sonra silinir. Google, silinen giriş bilgisini kendi yedeklerinden 180 gün içinde kaldırır.</li>
+                    <li>Arkadaşlarının sana yazdıkları, kendi sohbetlerinde. Onlar da gönderildikten 90 gün sonra silinir.</li>
+                </ul>
+            </div>
+            <p><span class="highlight">Hesaba bağlı olmayanlar:</span> Telefonundaki sorular, notlar ve tekrar geçmişin hesabında değil, telefonunda durur; onları Ayarlar'daki "Tüm verileri sil" ile ya da uygulamayı kaldırarak silersin. Pro aboneliği hesabını silince bitmez; Google Play'den iptal edilir. Google Drive yedeğin senin Drive'ında durur, bağlantıyla paylaştığın sorular 30 gün sonra kendiliğinden silinir.</p>
+        </div>
+
+        <h2 id="en">Delete your account</h2>
+        <p>In ReMemory an account exists only for Friends. It is created when you connect with Google. You can delete it yourself in the app; if you no longer have the app, write to us.</p>
+        <div class="card">
+            <div class="card-title">In the app</div>
+            <ul>
+                <li>Open ReMemory, go to Friends and tap the gear.</li>
+                <li>Choose <span class="highlight">Delete my account</span> and confirm.</li>
+                <li>Your profile disappears for everyone at once; the rest is usually deleted within a few minutes.</li>
+            </ul>
+        </div>
+        <div class="card">
+            <div class="card-title">Without the app</div>
+            <ul>
+                <li>Write to <a href="mailto:gozummuratcan@gmail.com?subject=Delete%20my%20account">gozummuratcan@gmail.com</a> from the Google address you connected Friends with, with the subject "Delete my account".</li>
+                <li>We delete the account within 30 days and tell you when it is done.</li>
+            </ul>
+        </div>
+        <div class="card">
+            <div class="card-title">What is deleted</div>
+            <ul>
+                <li>Your sign-in: the name, email address and picture address of your Google account.</li>
+                <li>Your profile, friend code, profile photo and study summary.</li>
+                <li>Your friends list, your requests and the people you blocked.</li>
+                <li>Every message, photo, voice message and reaction you sent. You also leave your groups.</li>
+                <li>Your duels and nudges, and the notification address of your phone.</li>
+            </ul>
+        </div>
+        <div class="card">
+            <div class="card-title">What is kept</div>
+            <ul>
+                <li>A reported message and the messages before it that a moderator can see, for up to 180 days.</li>
+                <li>A photo that was reported or stopped by the automatic check, for up to 180 days.</li>
+                <li>The record of moderators' decisions, without your name.</li>
+                <li>Technical records (IP address, type of device) are deleted after 30 days. Google removes a deleted sign-in from its own backups within 180 days.</li>
+                <li>What your friends wrote to you, in their own chats. It is deleted 90 days after it was sent.</li>
+            </ul>
+        </div>
+        <p><span class="highlight">Not part of the account:</span> The questions, notes and review history on your phone are stored on the phone, not in your account; delete them with "Delete all data" in Settings or by uninstalling the app. Deleting your account does not end a Pro subscription; cancel it in Google Play. A Google Drive backup stays in your own Drive, and questions you shared with a link are deleted automatically after 30 days.</p>
+
+        <div class="footer">
+            <div class="logo">ReMemory AI</div>
+            <p>&copy; 2026 Muratcan Gozum. All rights reserved.</p>
+            <p><a href="privacy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms of Service</a></p>
+        </div>
+    </div>
+</body>
+</html>
